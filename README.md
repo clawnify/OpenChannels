@@ -11,6 +11,8 @@
 
 [![Deploy to Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenChannels)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/shared-inbox?utm_source=github&utm_medium=readme&utm_campaign=OpenChannels): working internal apps you add to your workspace and adapt to your business.
+
 An open-source shared inbox built for teams whose first responder is an AI agent. Where classic shared inboxes exist so *humans* can answer everything, OpenChannels exists so a human can *review* everything: the agent triages, drafts, replies and logs what it did; you read one timeline per contact and jump in only when it matters.
 
 ## How it works
