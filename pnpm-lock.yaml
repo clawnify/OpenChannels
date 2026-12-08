@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@clawnify/app':
-        specifier: ^0.4.8
-        version: 0.4.8(@cloudflare/workers-types@5.20260804.1)(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(hono@4.13.0)(react@19.2.8)
+        specifier: ^0.4.17
+        version: 0.4.17(@cloudflare/workers-types@5.20260804.1)(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(hono@4.13.0)(react@19.2.8)
       '@clawnify/connections':
         specifier: ^0.4.0
         version: 0.4.0
       '@clawnify/db':
-        specifier: ^0.4.3
-        version: 0.4.3(@cloudflare/workers-types@5.20260804.1)
+        specifier: ^0.4.4
+        version: 0.4.4(@cloudflare/workers-types@5.20260804.1)
       '@clawnify/logokit':
         specifier: ^0.3.0
         version: 0.3.0
@@ -190,8 +190,8 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
-  '@clawnify/app@0.4.8':
-    resolution: {integrity: sha512-kDeP5J67x6BkTcdFPKgmr3bHuTKyhny2XXkrnyhlHXb4+nVNSYDgNWyeam/Pwkx6wnryvZ3nkv/VAlCDL0bZiA==}
+  '@clawnify/app@0.4.17':
+    resolution: {integrity: sha512-ognxA74nnbcK1HZYsvSgW/0YSxjEF9rZ0sbYhqIOdF4eY+h9xIK18YL/FDhzEGOkPQ7P1Ic+BpiOuBgSA/kOHg==}
     peerDependencies:
       '@hono/zod-openapi': '>=0.18 <1'
       '@phosphor-icons/react': '>=2'
@@ -206,8 +206,8 @@ packages:
   '@clawnify/connections@0.4.0':
     resolution: {integrity: sha512-aRVA8Y/MxIUfb+l4/WyUZ1sPcPN5EtVWe5j4eWzcnalRyGVBChPVEQuPjM39U38bRlsbKEYuMVUmYbhrig0XjA==}
 
-  '@clawnify/db@0.4.3':
-    resolution: {integrity: sha512-7CqhOilLT3xjyKwO1+B4hfo/Cy2jpkLfpmgXaiQUpKLmvyPYtqOf+3w+QQyGo0QWy5QzjN60HCX0COjk055ldg==}
+  '@clawnify/db@0.4.4':
+    resolution: {integrity: sha512-pzR468adI8bBpIBKAiv7gpTXLaVVpKCkh7HZZdtr4yNnpBvpB1VWGJIydNKGL9kjyW8l/CkvaTnCafsM6/T2Sw==}
 
   '@clawnify/integrations@0.3.0':
     resolution: {integrity: sha512-7sGiAADJYGiWwuCp1oQjM8iGdpjn34o2MNYXjhiTWQ1VoTP+CTU3nE7GxgIuJ8nxxmblPg5TDGItq2Jidru4kg==}
@@ -217,8 +217,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@clawnify/routes@0.3.0':
-    resolution: {integrity: sha512-ALKVoN1ui9KXSSoybSKumEiJ7fTAe793y2HwCPGEkvXlgV29yAGXad8qVOeGYzrKe6KACJ8twFA4uheQrJSmqA==}
+  '@clawnify/routes@0.3.1':
+    resolution: {integrity: sha512-Q4hhC7UY+nE1x7z9WIniT9s0bdCfeHddnhKN4J83J62RSnDZA8cS9fRI7v4RNTm+glJsTAiBTmPcb4+O8z4Baw==}
     peerDependencies:
       '@hono/zod-openapi': '>=0.18 <1'
       hono: '*'
@@ -2683,10 +2683,10 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@clawnify/app@0.4.8(@cloudflare/workers-types@5.20260804.1)(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(hono@4.13.0)(react@19.2.8)':
+  '@clawnify/app@0.4.17(@cloudflare/workers-types@5.20260804.1)(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(hono@4.13.0)(react@19.2.8)':
     dependencies:
-      '@clawnify/db': 0.4.3(@cloudflare/workers-types@5.20260804.1)
-      '@clawnify/routes': 0.3.0(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(hono@4.13.0)
+      '@clawnify/db': 0.4.4(@cloudflare/workers-types@5.20260804.1)
+      '@clawnify/routes': 0.3.1(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(hono@4.13.0)
       '@hono/zod-openapi': 0.19.10(hono@4.13.0)(zod@3.25.76)
       hono: 4.13.0
     optionalDependencies:
@@ -2727,7 +2727,7 @@ snapshots:
     dependencies:
       '@clawnify/integrations': 0.3.0
 
-  '@clawnify/db@0.4.3(@cloudflare/workers-types@5.20260804.1)':
+  '@clawnify/db@0.4.4(@cloudflare/workers-types@5.20260804.1)':
     dependencies:
       drizzle-orm: 0.45.2(@cloudflare/workers-types@5.20260804.1)
     transitivePeerDependencies:
@@ -2765,7 +2765,7 @@ snapshots:
 
   '@clawnify/logokit@0.3.0': {}
 
-  '@clawnify/routes@0.3.0(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(hono@4.13.0)':
+  '@clawnify/routes@0.3.1(@hono/zod-openapi@0.19.10(hono@4.13.0)(zod@3.25.76))(hono@4.13.0)':
     dependencies:
       '@hono/zod-openapi': 0.19.10(hono@4.13.0)(zod@3.25.76)
       hono: 4.13.0

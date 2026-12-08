@@ -568,7 +568,7 @@ export function ThreadPane({
       {/* Composer */}
       <footer className="shrink-0 border-t border-border p-3 md:p-4">
         <div className="card p-0">
-          <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b border-border px-3 py-2">
+          <div className="flex min-h-10 flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b border-border px-3 py-0.5">
             <div className="segmented" role="tablist" aria-label="Compose mode">
               {(["reply", "note"] as const).map((m) => (
                 <button
