@@ -527,7 +527,7 @@ export function App() {
       >
         <div className="flex h-10 shrink-0 items-center justify-between gap-2 border-b border-border px-4">
           <div className="flex min-w-0 flex-1 items-center gap-2">
-            <h1 className="truncate text-[0.9375rem] font-semibold leading-tight">{listTitle}</h1>
+            <h1 className="truncate text-sm font-semibold leading-tight">{listTitle}</h1>
             <span className="data shrink-0 text-xs text-muted">{total}</span>
             {stats && stats.queued > 0 ? (
               <span className="badge badge-warning" title="Waiting for your agent to send">
