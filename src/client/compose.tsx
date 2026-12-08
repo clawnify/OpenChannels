@@ -57,20 +57,18 @@ function Dialog({
         aria-label={title}
         className="flex max-h-[85vh] w-full max-w-lg flex-col overflow-hidden rounded-lg bg-surface shadow-float"
       >
-        <div className="flex shrink-0 items-start gap-3 border-b border-border px-5 py-4">
-          <div className="min-w-0 flex-1">
-            <h2 className="text-base font-semibold leading-tight">{title}</h2>
-            {description ? <p className="mt-1 text-[0.8125rem] leading-[1.45] text-muted">{description}</p> : null}
-          </div>
+        <div className="flex h-10 shrink-0 items-center gap-3 border-b border-border pl-5 pr-4">
+          <h2 className="min-w-0 flex-1 truncate text-sm font-semibold">{title}</h2>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close dialog"
-            className="btn btn-ghost -mr-1 -mt-0.5 size-8 shrink-0 px-0"
+            className="btn btn-ghost size-8 shrink-0 px-0"
           >
             <X className="size-4" aria-hidden />
           </button>
         </div>
+        {description ? <p className="shrink-0 px-5 pt-4 text-[0.8125rem] leading-[1.45] text-muted">{description}</p> : null}
         {children}
       </div>
     </div>

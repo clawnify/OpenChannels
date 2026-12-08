@@ -462,7 +462,7 @@ export function ThreadPane({
   return (
     <section className="flex min-h-0 min-w-0 flex-1 flex-col bg-background">
       {/* Toolbar */}
-      <header className="flex h-14 shrink-0 items-center gap-3 border-b border-border px-4 md:px-5">
+      <header className="flex h-10 shrink-0 items-center gap-3 border-b border-border px-4 md:px-5">
         {onBack ? (
           <button
             type="button"
@@ -476,7 +476,7 @@ export function ThreadPane({
         <Avatar contact={contact} size={8} />
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
-            <h1 className="truncate text-[1.375rem] font-semibold leading-tight tracking-[-0.01em]">
+            <h1 className="truncate text-sm font-semibold leading-tight">
               {contactLabel(contact)}
             </h1>
             <ChannelChip channel={conversation.channel} />
@@ -568,7 +568,7 @@ export function ThreadPane({
       {/* Composer */}
       <footer className="shrink-0 border-t border-border p-3 md:p-4">
         <div className="card p-0">
-          <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b border-border px-3 py-2">
+          <div className="flex min-h-10 flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b border-border px-3 py-0.5">
             <div className="segmented" role="tablist" aria-label="Compose mode">
               {(["reply", "note"] as const).map((m) => (
                 <button

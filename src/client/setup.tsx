@@ -37,8 +37,8 @@ export function WhatsAppSetup() {
 
   return (
     <section className="flex min-h-0 min-w-0 flex-1 flex-col bg-background">
-      <header className="flex h-14 shrink-0 items-center gap-3 border-b border-border px-4 md:px-5">
-        <h1 className="flex-1 truncate text-[1.375rem] font-semibold leading-tight tracking-[-0.01em]">
+      <header className="flex h-10 shrink-0 items-center gap-3 border-b border-border px-4 md:px-5">
+        <h1 className="flex-1 truncate text-sm font-semibold leading-tight">
           WhatsApp setup
         </h1>
         <button
@@ -243,9 +243,11 @@ function RegisterDialog({
         aria-label="Register phone number"
         className="w-full max-w-sm overflow-hidden rounded-lg bg-surface shadow-float"
       >
-        <div className="border-b border-border px-5 py-4">
-          <h2 className="text-base font-semibold leading-tight">Register {phone.displayPhoneNumber}</h2>
-          <p className="mt-1 text-[0.8125rem] leading-[1.45] text-muted">
+        <div className="flex h-10 items-center border-b border-border px-5">
+          <h2 className="truncate text-sm font-semibold">Register {phone.displayPhoneNumber}</h2>
+        </div>
+        <div className="px-5 pt-4">
+          <p className="text-[0.8125rem] leading-[1.45] text-muted">
             Choose a 6-digit two-step-verification PIN. It goes straight to Meta — we never store
             it, so write it down before you continue.
           </p>
